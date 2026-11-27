@@ -1,4 +1,4 @@
-<table width="50%" align="center">
+<img width="1766" height="916" alt="image" src="https://github.com/user-attachments/assets/a48b222a-8ceb-4c85-873e-0807293314de" /><table width="50%" align="center">
   <tr>
     <td align="center">
       <h1>Portafolio Sebastián Muñoz Aravena</h1>
@@ -321,7 +321,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
     <td width="50%" align="center" valign="top">
       <b>Modelo 3D General de la zona del Palacio Pereira trabajada </b><br>
       <b></b><br>
-      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/SSUnity1.png.png" 
+      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Model00.png" 
            width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
       <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
         Modelo 3D desarrollado por mi en blender recrendo el palacio fielmente imaginandolo 100 años en el futuro
