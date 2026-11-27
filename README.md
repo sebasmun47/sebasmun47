@@ -302,7 +302,6 @@ adaptándome a las necesidades de cada proyecto.
 <h2 align="center">🛠️ PRACTICA PROFESIONAL </h2>
 
 ### Proyecto Auratán en colaboracion con la Artista Valentina Maldonado 
-
 <b></b><br> 
 El proyecto consiste en la digitalización, reconstrucción y abstracción tridimensional del Palacio Pereira, proyectando su transformación 100 años en el futuro. A partir de planos y documentación del edificio patrimonial existente, ubicado en Santiago de Chile, se desarrolla una experiencia 3D explorable e inmersiva que permite recorrer e interactuar con una reinterpretación futurista del espacio arquitectónico.
 ### Mi rol dentro del proyecto
