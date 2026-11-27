@@ -306,7 +306,8 @@ El proyecto consiste en la digitalización, reconstrucción y abstracción tridi
 
 <b></b><br> 
 Acerca de mis cargos en el proyecto
-<b></b><br> 
+<b>Acerca de mis cargos en el proyecto </b><br> 
+
 Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el desarrollo conceptual y visual de todo el proyecto.
 Algunas de mis tareas en el proyecto eran:
 • Diseño y desarrollo del nivel, definiendo la distribución, composición y ambientación del escenario para la experiencia de Realidad Virtual.
@@ -455,6 +456,6 @@ Mis Redes
 <h2 align="center"></h2>
 Portafolio Desarrollado por mi mismo en constante actualización
 <br><br><!--Espacio entre secciones-->
-Last Edited On: 15/04/2026
+Last Edited On: 27/11/2026
 
 
