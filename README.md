@@ -310,17 +310,16 @@ El proyecto consiste en la digitalización, reconstrucción y abstracción tridi
 Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el desarrollo conceptual y visual de todo el proyecto.
 <b></b><br> 
 ### Mis responsabilidades en el proyecto
-<b></b><br> 
-
-Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el desarrollo conceptual y visual de todo el proyecto.
-
-<b></b><br> 
-Algunas de mis tareas en el proyecto eran:
 • Diseño y desarrollo del nivel, definiendo la distribución, composición y ambientación del escenario para la experiencia de Realidad Virtual.
 • Modelado 3D del edificio actual y creación de una interpretación del espacio 100 años en el futuro.
 • Creación de props y elementos decorativos para complementar y ambientar el escenario.
 • Preparación y optimización de assets 3D para su implementación en un entorno de Realidad Virtual. 
 • Coordinación de reuniones periódicas junto a otros dos líderes de área(a. de programación y a. de cordinación), orientadas a informar y alinear al equipo sobre los avances del proyecto, además de guiar su desarrollo en concordancia con la visión e interpretación artística de Valentina M.
+
+<b></b><br> 
+
+
+
 
 <table border="0" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
   <tr style="height:320px;">
