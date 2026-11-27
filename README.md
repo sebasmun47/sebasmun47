@@ -301,11 +301,11 @@ adaptándome a las necesidades de cada proyecto.
 
 <h2 align="center">🛠️ PRACTICA PROFESIONAL </h2>
 
-### Proyecto Auratán en colaboracion con la Artista Valentina Maldonado 
+### *Proyecto Auratán en colaboracion con la Artista Valentina Maldonado 
 El proyecto consiste en la digitalización, reconstrucción y abstracción tridimensional del Palacio Pereira, proyectando su transformación 100 años en el futuro. A partir de planos y documentación del edificio patrimonial existente, ubicado en Santiago de Chile, se desarrolla una experiencia 3D explorable e inmersiva que permite recorrer e interactuar con una reinterpretación futurista del espacio arquitectónico.
-### Mi rol dentro del proyecto
+### *Mi rol dentro del proyecto
 Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el desarrollo conceptual y visual de todo el proyecto.
-### Mis responsabilidades en el proyecto
+### *Mis responsabilidades en el proyecto
 • Diseño y desarrollo del nivel, definiendo la distribución, composición y ambientación del escenario para la experiencia de Realidad Virtual.
 • Modelado 3D del edificio actual y creación de una interpretación del espacio 100 años en el futuro.
 • Creación de props y elementos decorativos para complementar y ambientar el escenario.
