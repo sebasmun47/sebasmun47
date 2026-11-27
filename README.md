@@ -351,9 +351,9 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 <table border="0" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
   <tr style="height:320px;">
     <td width="50%" align="center" valign="top">
-      <b>Modelo 3D General de la zona del Palacio Pereira trabajada </b><br>
+      <b>Modelo 3D de una escultura diseñada por Valentina maldonado </b><br>
       <b></b><br>
-      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/SSUnity1.png.png" 
+      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Model01.png.png" 
            width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
       <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
         Modelo 3D desarrollado por mi en blender recrendo el palacio fielmente imaginandolo 100 años en el futuro
