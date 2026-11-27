@@ -263,6 +263,42 @@ adaptándome a las necesidades de cada proyecto.
   </tr>
 </table>
 
+<h2 align="center">🛠️ PRACTICA</h2>
+
+### Algunos de mis Proyectos  
+
+<table border="0" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
+  <tr style="height:320px;">
+    <td width="50%" align="center" valign="top">
+      <b>Unity</b><br>
+      <b></b><br>
+      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/SSUnity1.png.png" 
+           width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
+      <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
+        Proyecto desarrollado en Unity el cual estoy desarrollando actualmente, es un escenario que es una abstraccion del Antiguo Hospital San jose 
+      </div>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <b>Unreal Engine</b><br>
+      <b></b><br>
+      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/UnrealProject3D.png" 
+           width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
+      <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
+        Proyecto desarrollado por mi unicamente en Unreal Engine 5 para testiar y poner en practica apartados basicos del motor
+        <b></b><br>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="padding: 2px 0 0 0;">
+      <a href="https://drive.google.com/drive/folders/1MFZSjcCtyKS5SeiHrtBfaf4uD07zYM2f?usp=drive_link">[ Click para Ver más Proyectos de Unity ]</a>
+    </td>
+    <td align="center" style="padding: 2px 0 0 0;">
+      <a href="https://drive.google.com/drive/folders/1ExgaBHNeFHbVlnd1lozA0OBhCHp0j4nG?usp=drive_link">[ Click para Ver más Proyectos de Unreal ]</a>
+    </td>
+  </tr>
+</table>
+
 <table border="0" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
   <tr style="height:620px;">
     <td width="50%" align="center" valign="top">
