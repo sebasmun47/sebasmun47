@@ -353,7 +353,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
     <td width="50%" align="center" valign="top">
       <b>Modelo 3D de una escultura diseñada por Valentina maldonado </b><br>
       <b></b><br>
-      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Model01.png.png" 
+      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Model01.png" 
            width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
       <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
         Modelo 3D desarrollado por mi en blender recrendo el palacio fielmente imaginandolo 100 años en el futuro
