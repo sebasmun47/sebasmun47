@@ -305,10 +305,12 @@ adaptándome a las necesidades de cada proyecto.
 El proyecto consiste en la digitalización, reconstrucción y abstracción tridimensional del Palacio Pereira, proyectando su transformación 100 años en el futuro. A partir de planos y documentación del edificio patrimonial existente, ubicado en Santiago de Chile, se desarrolla una experiencia 3D explorable e inmersiva que permite recorrer e interactuar con una reinterpretación futurista del espacio arquitectónico.
 
 <b></b><br> 
-Acerca de mis cargos en el proyecto
+
 <b>Acerca de mis cargos en el proyecto </b><br> 
 
 Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el desarrollo conceptual y visual de todo el proyecto.
+
+<b></b><br> 
 Algunas de mis tareas en el proyecto eran:
 • Diseño y desarrollo del nivel, definiendo la distribución, composición y ambientación del escenario para la experiencia de Realidad Virtual.
 • Modelado 3D del edificio actual y creación de una interpretación del espacio 100 años en el futuro.
