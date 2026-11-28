@@ -337,16 +337,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
       </div>
     </td>
   </tr>
-  <tr>
-    <td align="center" style="padding: 2px 0 0 0;">
-      <a href="https://drive.google.com/drive/folders/1MFZSjcCtyKS5SeiHrtBfaf4uD07zYM2f?usp=drive_link">[ Click para Ver más Proyectos de Unity ]</a>
-    </td>
-    <td align="center" style="padding: 2px 0 0 0;">
-      <a href="https://drive.google.com/drive/folders/1ExgaBHNeFHbVlnd1lozA0OBhCHp0j4nG?usp=drive_link">[ Click para Ver más Proyectos de Unreal ]</a>
-    </td>
-  </tr>
-</table>
-
+ 
 <table border="0" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
   <tr style="height:320px;">
     <td width="50%" align="center" valign="top">
