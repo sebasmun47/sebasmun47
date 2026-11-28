@@ -1,4 +1,4 @@
-<img width="1766" height="916" alt="image" src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/CastoriaAndMuramasa.png" /><table width="50%" align="center">
+<img width="1920" height="1080" alt="image" src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/CastoriaAndMuramasa.png" /><table width="50%" align="center">
   <tr>
     <td align="center">
       <h1>Portafolio Sebastián Muñoz Aravena</h1>
