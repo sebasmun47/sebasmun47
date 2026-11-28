@@ -388,16 +388,60 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 </table>
 
 <!------------------------------------------------------------------Seccion de Links de Auratan----------------------------------------------------------------------------->
+<h2 align="center">CONTACTO</h2>
 
+<p align="center">Mis Redes</p>
+
+<table width="100%">
+  <!-- TITULOS -->
+  <tr>
+    <td align="center"><b>Correo</b></td>
+    <td align="center"><b>ArtStation</b></td>
+    <td align="center"><b>Sketchfab</b></td>
+  </tr>
+
+  <!-- ICONOS -->
+  <tr>
+    <td align="center">
+      <a href="mailto:munozsebastianx@gmail.com">
+        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoCorreopng.png" width="60">
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://www.artstation.com/sebashhx_mun99">
+        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoArtStationpng.png" width="60">
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://sketchfab.com/SebmunozX">
+        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoSketchfab.png" width="60">
+      </a>
+    </td>
+  </tr>
+
+  <!-- TEXTOS -->
+  <tr>
+    <td align="center">
+      munozsebastianx@gmail.com
+    </td>
+    <td align="center">
+      <a href="https://www.artstation.com/sebashhx_mun99">
+        https://www.artstation.com/sebashhx_mun99
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://sketchfab.com/SebmunozX">
+        https://sketchfab.com/SebmunozX
+      </a>
+    </td>
+  </tr>
+</table>
 
 <!-- RECURSOS DEL PROYECTO -->
 
 <h2 align="center">ENLACE A DRIVE</h2>
-
-<p align="center">Enlaces Directos a mi Drive Personal</p>
-
+<p align="left">Enlaces Directos a mi Drive Personal</p>
 <br>
-
 <table width="100%">
   <tr>
     <!-- LINK DE RECURSOS -->
