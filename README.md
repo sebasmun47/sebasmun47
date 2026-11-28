@@ -327,9 +327,9 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
       </div>
     </td>
     <td width="50%" align="center" valign="top">
-      <b>Unreal Engine</b><br>
+      <b>Entorno 3D para mejorar la inmersion de la experiencia de Realidad Virtual </b><br>
       <b></b><br>
-      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/UnrealProject3D.png" 
+      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Model000.png" 
            width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
       <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
         Proyecto desarrollado por mi unicamente en Unreal Engine 5 para testiar y poner en practica apartados basicos del motor
