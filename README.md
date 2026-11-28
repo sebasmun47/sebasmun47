@@ -428,6 +428,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
     </td>
   </tr>
 </table>
+<br>
 <!-- RECURSOS DEL PROYECTO -->
 <h2 align="center">ENLACE A DRIVE</h2>
 <p align="left">Enlaces Directos a mi Drive Personal</p>
