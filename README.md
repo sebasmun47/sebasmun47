@@ -395,18 +395,18 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
  <table width="100%">
   <tr>
     <!-- LINK DE RECURSOS -->
-    <td align="center" width="33%">
+    <td align="center" width="49%">
       <a href="https://drive.google.com/drive/folders/1olqyPQOinduk815ycKlyPjVQPXv9cpST?usp=drive_link">
         <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan.png" width="60">
         <br>
         Link a los registros de Auratán
       </a>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="49%">
       <a href="https://drive.google.com/drive/folders/12kuuOyBBYbbfOH00WIKIL-wVMM2LFC4m?usp=drive_link">
         <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan2.png" width="60">
         <br>
-        Link a las Fotos del Evento
+        Link a las Fotos del Evento de Inaguración de Auratán
       </a>
     </td>
   </tr>
