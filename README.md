@@ -391,12 +391,12 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
       </div>
     </td>
     <td width="50%" align="center" valign="top">
-      <b>Modelo 3D hecho por mi de una escultura diseñada por Valentina maldonado</b><br>
+      <b>Modelos 3D hechos por mi de recursos para adornar el escenario de Auratán </b><br>
       <b></b><br>
-      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Model04.png" 
+      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Props01.png" 
            width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
       <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
-        La imagen corresponde al modelo en blender, desarrollado en el mismo software.
+        La imagen corresponde a un asset de un cerca de metal oxidada y otro asset de enredaderas que cubren las paredes del escenario, ambos recursos fueron hechos blender por mi mismo.
         <b></b><br>
       </div>
     </td>
