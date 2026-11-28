@@ -396,7 +396,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
       <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Props01.png" 
            width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
       <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
-        La imagen corresponde a un asset de un cerca de metal oxidada y otro asset de enredaderas que cubren las paredes del escenario, ambos recursos fueron hechos blender por mi mismo.
+        La imagen corresponde a dos assets, el primero de una cerca de metal oxidada y el segundo de enredaderas que cubren las paredes del escenario, ambos recursos fueron elaborados en blender por mi mismo con el fin de embellecer el escenario.
         <b></b><br>
       </div>
     </td>
