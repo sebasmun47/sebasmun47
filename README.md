@@ -389,13 +389,15 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 
 <!------------------------------------------------------------------Seccion de Links de Auratan----------------------------------------------------------------------------->
 <h2 align="center">ENLACE A RECURSOS BITACORA DEL DESARROLLO DE AURATÁN</h2>
-<table border="0" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
-   <tr>
-    <td align="center" style="padding: 2px 0 0 0;">
-      <a href="https://drive.google.com/drive/folders/1MFZSjcCtyKS5SeiHrtBfaf4uD07zYM2f?usp=drive_link">[ Click para Ver más Proyectos de Unity ]</a>
-    </td>
-    <td align="center" style="padding: 2px 0 0 0;">
-      <a href="https://drive.google.com/drive/folders/1ExgaBHNeFHbVlnd1lozA0OBhCHp0j4nG?usp=drive_link">[ Click para Ver más Proyectos de Unreal ]</a>
+Enlaces Directos a un Drive con mi documentación del desarrollo de Auratán
+
+<table align="left">
+  <tr>
+    <td align="center">
+      <a href="https://drive.google.com/drive/folders/14ZjrWb4VKIurCs9YLhg0tkQVGw5VzJo8?usp=sharing">
+        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan.png" width="60"><br/>
+        Link de todos los Recursos
+      </a>
     </td>
   </tr>
 </table>
