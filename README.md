@@ -1,11 +1,8 @@
-<table>
+<img width="1920" height="1080" alt="image" src="https://githubusercontent.com" /><table width="50%" align="center">
   <tr>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/IMG1.png" alt="Proyecto 3D" width="100%" />
-    </td>
-    <td width="50%" align="left">
-      <h1>Mi Portafolio</h1>
-      <h2>Sebastián Muñoz Aravena</h2>
+    <td align="center">
+      <h1 align="left">Mi Portafolio</h1>
+      <h1>Sebastián Muñoz Aravena</h1>
       <p>Game Developer Generalista</p>
     </td>
   </tr>
