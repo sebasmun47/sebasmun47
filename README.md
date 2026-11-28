@@ -389,7 +389,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 
 <!------------------------------------------------------------------Seccion de Links de Auratan----------------------------------------------------------------------------->
 <h2 align="center">RECURSOS BITACORA DEL DESARROLLO DE AURATÁN</h2>
-<p align="left">Capturas de pantalla del desarollo del proyecto</p>
+<p align="left">Capturas de pantalla y registro del desarollo del proyecto</p>
 <table width="100%">
   <!-- TITULOS -->
  <table width="100%">
@@ -397,9 +397,9 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
     <!-- LINK DE RECURSOS -->
     <td align="center" width="33%">
       <a href="https://drive.google.com/drive/folders/14ZjrWb4VKIurCs9YLhg0tkQVGw5VzJo8?usp=sharing">
-        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoDrivepng.png" width="60">
+        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan.png" width="60">
         <br>
-        Link de todos los Recursos
+        Link a los registros de Auratán
       </a>
     </td>
   </tr>
