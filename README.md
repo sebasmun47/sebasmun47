@@ -394,15 +394,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
   <!-- TITULOS -->
  
   <!-- ICONOS -->
-  <td align="center">
-      munozsebastianx@gmail.com
-    </td>
-    <td align="center">
-      <a href="https://www.artstation.com/sebashhx_mun99">
-        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoDrivepng.png" width="60">
-        https://www.artstation.com/sebashhx_mun99
-      </a>
-    </td>
+  
   
   <!-- TEXTOS -->
  
