@@ -78,15 +78,14 @@ Y Mis roles principales donde me gustaria desempeñarme son:
 <h6 align="left" </h6>
 <b>&nbsp;Sin embargo, puedo desempeñarme sin inconvenientes en cualquier rol que se me asigne, según las necesidades de los proyectos en &nbsp;los cuales vaya a trabajar en el futuro,</b><br>
   &nbsp;gracias a mis años estudiante y formación he adquirido experiencia perfeccionando mis habilidades en herramientas digitales, &nbsp;optimizando mi eficiencia laboral.
-Gracias a esto puedo desempeñarme tambien sin problema en cualquier otro rol, por ejemplo ya eh &nbsp;trabajado previamente en:
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Es por esto que puedo desempeñarme también sin problema en cualquier otro rol, por ejemplo ya he trabajado previamente en:&nbsp;
 
 - UX y UI Designer
 - Game Designer
-- Programmer(C#)
-- QA(Quality Assurance
+- Programmer (C#)
+- QA (Quality Assurance)
 - Animator
-- Entre otros,...
+- Entre otros...
 
     
 </p>
