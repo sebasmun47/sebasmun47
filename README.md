@@ -405,13 +405,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
     </td>
   
   <!-- TEXTOS -->
-  <tr>
-    <td align="center">
-      Recursos
-      <a href="https://www.artstation.com/sebashhx_mun99">
-    </td> 
-  </tr>
-</table>
+ 
 <br>
 <!-- RECURSOS DEL PROYECTO -->
 <h2 align="center">ENLACE A DRIVE</h2>
