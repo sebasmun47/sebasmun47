@@ -1,4 +1,4 @@
-<img width="1766" height="916" alt="image" src="https://github.com/user-attachments/assets/a48b222a-8ceb-4c85-873e-0807293314de" /><table width="50%" align="center">
+
   <tr>
     <td align="center">
       <h1>Portafolio Sebastián Muñoz Aravena</h1>
