@@ -394,13 +394,14 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
   <!-- TITULOS -->
  
   <!-- ICONOS -->
-  <tr>
+  <td align="center">
+      munozsebastianx@gmail.com
+    </td>
     <td align="center">
-      <a href="mailto:munozsebastianx@gmail.com">
-        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan.png" width="60">
+      <a href="https://www.artstation.com/sebashhx_mun99">
+        https://www.artstation.com/sebashhx_mun99
       </a>
     </td>
-  </tr>
   
   <!-- TEXTOS -->
   <tr>
