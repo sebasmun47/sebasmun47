@@ -387,6 +387,19 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
   </tr>
 </table>
 
+<!------------------------------------------------------------------Seccion de Links de Auratan----------------------------------------------------------------------------->
+<tr>
+    <td align="center" style="padding: 2px 0 0 0;">
+      <a href="https://drive.google.com/drive/folders/1MFZSjcCtyKS5SeiHrtBfaf4uD07zYM2f?usp=drive_link">[ Click para Ver más Proyectos de Unity ]</a>
+    </td>
+    <td align="center" style="padding: 2px 0 0 0;">
+      <a href="https://drive.google.com/drive/folders/1ExgaBHNeFHbVlnd1lozA0OBhCHp0j4nG?usp=drive_link">[ Click para Ver más Proyectos de Unreal ]</a>
+    </td>
+  </tr>
+<!-- RECURSOS DEL PROYECTO -->
+
+
+
 <!--Seccion de Links-->
 
 <h2 align="center">ENLACE A DRIVE</h2>
