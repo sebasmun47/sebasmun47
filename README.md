@@ -337,6 +337,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
       </div>
     </td>
   </tr>
+</table>
  
 <table border="0" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
   <tr style="height:320px;">
@@ -360,6 +361,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
       </div>
     </td>
   </tr>
+</table>
 
   <table border="0" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
   <tr style="height:320px;">
@@ -383,6 +385,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
       </div>
     </td>
   </tr>
+</table>
 
 <!--Seccion de Links-->
 
