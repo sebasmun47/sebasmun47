@@ -390,7 +390,6 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 <!------------------------------------------------------------------Seccion de Links de Auratan----------------------------------------------------------------------------->
 <h2 align="center">CONTACTO</h2>
 <p align="left">Mis Redes</p>
-
 <table width="100%">
   <!-- TITULOS -->
   <tr>
@@ -398,7 +397,6 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
     <td align="center"><b>ArtStation</b></td>
     <td align="center"><b>Sketchfab</b></td>
   </tr>
-
   <!-- ICONOS -->
   <tr>
     <td align="center">
@@ -417,8 +415,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
       </a>
     </td>
   </tr>
-  <br>
-
+  
   <!-- TEXTOS -->
   <tr>
     <td align="center">
@@ -431,9 +428,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
     </td>
   </tr>
 </table>
-
 <!-- RECURSOS DEL PROYECTO -->
-
 <h2 align="center">ENLACE A DRIVE</h2>
 <p align="left">Enlaces Directos a mi Drive Personal</p>
 <table width="100%">
@@ -464,9 +459,8 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
     </td>
   </tr>
 </table>
-
+<br>
 <!-- SECCION DE CONTACTO -->
-
 <h2 align="center">CONTACTO</h2>
 
 <p align="left">Mis Redes</p>
