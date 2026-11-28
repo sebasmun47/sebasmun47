@@ -394,24 +394,12 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
   <!-- TITULOS -->
   <tr>
     <td align="center"><b>Correo</b></td>
-    <td align="center"><b>ArtStation</b></td>
-    <td align="center"><b>Sketchfab</b></td>
   </tr>
   <!-- ICONOS -->
   <tr>
     <td align="center">
       <a href="mailto:munozsebastianx@gmail.com">
-        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoCorreopng.png" width="60">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.artstation.com/sebashhx_mun99">
-        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoArtStationpng.png" width="60">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://sketchfab.com/SebmunozX">
-        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoSketchfab.png" width="60">
+        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan.png" width="60">
       </a>
     </td>
   </tr>
