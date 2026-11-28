@@ -309,7 +309,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 - Diseño y desarrollo del nivel, definiendo la distribución, composición y ambientación del escenario para la experiencia de Realidad Virtual.
 - Modelado 3D del edificio actual y creación de una interpretación del espacio 100 años en el futuro.
 - Creación de props y elementos decorativos para complementar y ambientar el escenario.
-- Preparación y optimización de assets 3D para su implementación en un entorno de Realidad Virtual.
+- Preparación y optimización de poligonaje(retopología) de assets 3D para su implementación en un entorno de Realidad Virtual.
 - Coordinación de reuniones periódicas junto a otros dos líderes de área (programación y coordinación), orientadas a informar y alinear al equipo sobre los avances del proyecto, además de guiar su desarrollo en concordancia con la visión e interpretación artística de Valentina M.
 
 <b></b><br> 
