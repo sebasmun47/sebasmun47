@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Banner.png" />
+<img width="1920" height="1080" alt="image" src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Banner01.png" />
 
 <div align="center">
   <h1 align="left">Mi Portafolio</h1>
