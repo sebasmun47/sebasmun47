@@ -389,8 +389,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 
 <!------------------------------------------------------------------Seccion de Links de Auratan----------------------------------------------------------------------------->
 <h2 align="center">CONTACTO</h2>
-
-<p align="center">Mis Redes</p>
+<p align="left">Mis Redes</p>
 
 <table width="100%">
   <!-- TITULOS -->
@@ -429,11 +428,6 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
         https://www.artstation.com/sebashhx_mun99
       </a>
     </td>
-    <td align="center">
-      <a href="https://sketchfab.com/SebmunozX">
-        https://sketchfab.com/SebmunozX
-      </a>
-    </td>
   </tr>
 </table>
 
@@ -441,7 +435,6 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 
 <h2 align="center">ENLACE A DRIVE</h2>
 <p align="left">Enlaces Directos a mi Drive Personal</p>
-<br>
 <table width="100%">
   <tr>
     <!-- LINK DE RECURSOS -->
@@ -477,7 +470,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 
 <h2 align="center">CONTACTO</h2>
 
-<p align="center">Mis Redes</p>
+<p align="left">Mis Redes</p>
 
 <table width="100%">
   <!-- TITULOS -->
