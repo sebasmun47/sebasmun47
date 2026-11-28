@@ -361,6 +361,29 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
     </td>
   </tr>
 
+  <table border="0" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
+  <tr style="height:320px;">
+    <td width="50%" align="center" valign="top">
+      <b>Modelo 3D hecho por mi de una escultura diseñada por Valentina maldonado </b><br>
+      <b></b><br>
+      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Model01.png" 
+           width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
+      <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
+        La imagen corresponde al modelo hecho en blender y visto en unity con texturas y material agregados.
+      </div>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <b>Modelo 3D hecho por mi de una escultura diseñada por Valentina maldonado</b><br>
+      <b></b><br>
+      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Model02.png" 
+           width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
+      <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
+        La imagen corresponde al modelo en blender, desarrollado en el mismo software.
+        <b></b><br>
+      </div>
+    </td>
+  </tr>
+
 <!--Seccion de Links-->
 
 <h2 align="center">ENLACE A DRIVE</h2>
