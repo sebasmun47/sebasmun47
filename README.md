@@ -388,6 +388,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 </table>
 
 <!------------------------------------------------------------------Seccion de Links de Auratan----------------------------------------------------------------------------->
+<h2 align="center">ENLACE A RECURSOS BITACORA DEL DESARROLLO DE AURATÁN</h2>
 <table border="0" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse;">
    <tr>
     <td align="center" style="padding: 2px 0 0 0;">
