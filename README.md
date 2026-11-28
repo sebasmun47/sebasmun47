@@ -417,6 +417,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
       </a>
     </td>
   </tr>
+  <br>
 
   <!-- TEXTOS -->
   <tr>
