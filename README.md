@@ -396,7 +396,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
   <tr>
     <!-- LINK DE RECURSOS -->
     <td align="center" width="33%">
-      <a href="https://drive.google.com/drive/folders/14ZjrWb4VKIurCs9YLhg0tkQVGw5VzJo8?usp=sharing">
+      <a href="https://drive.google.com/drive/folders/1olqyPQOinduk815ycKlyPjVQPXv9cpST?usp=drive_link">
         <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan.png" width="60">
         <br>
         Link a los registros de Auratán
