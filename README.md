@@ -301,7 +301,7 @@ adaptándome a las necesidades de cada proyecto.
 <h2 align="center">🛠️ PRACTICA PROFESIONAL </h2>
 
 ### ➤ Proyecto Auratán en colaboracion con la Artista Valentina Maldonado 
-El proyecto consiste en la digitalización, reconstrucción y abstracción tridimensional del Palacio Pereira, proyectando su transformación 100 años en el futuro. A partir de planos y documentación del edificio patrimonial existente, ubicado en Santiago de Chile, se desarrolla una experiencia 3D explorable e inmersiva que permite recorrer e interactuar con una reinterpretación futurista del espacio arquitectónico.
+El proyecto consiste en la digitalización, reconstrucción y abstracción tridimensional del Palacio Pereira, proyectando su transformación 100 años en el futuro. A partir de planos y documentación del edificio patrimonial existente, ubicado en Santiago de Chile, se desarrolla una experiencia 3D explorable e inmersiva en realidad virtual que permite recorrer e interactuar con una reinterpretación futurista del espacio arquitectónico.
 ### ➤ Mi rol dentro del proyecto
 Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el desarrollo conceptual y visual de todo el proyecto.
 ### ➤ Mis responsabilidades en el proyecto
@@ -332,7 +332,7 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
       <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/Model000.png" 
            width="426" height="240" style="border-radius: 8px; margin: 5px 0;">
       <div style="min-height:50px; line-height:1.3; padding:0 5px; margin:0;">
-        Proyecto desarrollado por mi unicamente en Unreal Engine 5 para testiar y poner en practica apartados basicos del motor
+        Me encargue de mejorar el aspecto visual de la experiencia en auratán, "maquillando" el escenario creando estos edificios deteriorados alrededor para simular el futuro distopico 100 años en el futuro, ademas de trabajar en el shaders ambientales y de materiales para optimizar la visualizacion de un futuro distopico con mucha contaminación
         <b></b><br>
       </div>
     </td>
