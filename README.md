@@ -1,14 +1,10 @@
-<img width="1920" height="1080" alt="image" src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/IMG1.png" />
+<img width="1920" height="1080" alt="image" src="https://githubusercontent.com" />
 
-<table width="100%">
-  <tr>
-    <td width="100%" align="center">
-      <h1 align="left">Mi Portafolio</h1>
-      <h1>Sebastián Muñoz Aravena</h1>
-      <p>Game Developer Generalista</p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <h1 align="left">Mi Portafolio</h1>
+  <h1>Sebastián Muñoz Aravena</h1>
+  <p>Game Developer Generalista</p>
+</div>
 
 <img align="left" src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/kurochan.png" width="300" />
 <h6 align="left" </h6>
