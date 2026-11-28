@@ -405,13 +405,9 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
   <!-- TEXTOS -->
   <tr>
     <td align="center">
-      munozsebastianx@gmail.com
-    </td>
-    <td align="center">
+      Recursos
       <a href="https://www.artstation.com/sebashhx_mun99">
-        https://www.artstation.com/sebashhx_mun99
-      </a>
-    </td>
+    </td> 
   </tr>
 </table>
 <br>
