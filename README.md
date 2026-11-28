@@ -392,31 +392,37 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 <p align="left">Capturas de pantalla y registro del desarollo del proyecto</p>
 <table width="100%">
   <!-- TITULOS -->
- <table width="100%">
+
+<table width="100%">
+  <!-- FILA DE IMAGENES -->
   <tr>
-    <!-- LINK DE RECURSOS -->
-   <tr>
-  <td align="center" width="50%" valign="middle">
-    <a href="https://drive.google.com/drive/folders/1olqyPQOinduk815ycKlyPjVQPXv9cpST?usp=drive_link">
-      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan.png" width="60">
-      <p align="center">
-        Link a los registros del desarrollo de Auratán
-      </p>
-    </a>
-  </td>
+    <td align="center" width="50%" valign="bottom">
+      <a href="https://drive.google.com/drive/folders/1olqyPQOinduk815ycKlyPjVQPXv9cpST?usp=drive_link">
+        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan.png" width="60">
+      </a>
+    </td>
+    <td align="center" width="50%" valign="bottom">
+      <a href="https://drive.google.com/drive/folders/12kuuOyBBYbbfOH00WIKIL-wVMM2LFC4m?usp=drive_link">
+        <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan2.png" width="60">
+      </a>
+    </td>
+  </tr>
 
-  <td align="center" width="50%" valign="middle">
-    <a href="https://drive.google.com/drive/folders/12kuuOyBBYbbfOH00WIKIL-wVMM2LFC4m?usp=drive_link">
-      <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoAuratan2.png" width="60">
-      <p align="center">
-        Link a las fotos de inauguración de Auratán
-      </p>
-    </a>
-  </td>
-</tr>
-
-   
+  <!-- FILA DE TEXTOS -->
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://drive.google.com/drive/folders/1olqyPQOinduk815ycKlyPjVQPXv9cpST?usp=drive_link">
+        <p>Link a los registros del desarrollo de Auratán</p>
+      </a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://drive.google.com/drive/folders/12kuuOyBBYbbfOH00WIKIL-wVMM2LFC4m?usp=drive_link">
+        <p>Link a las fotos de inauguración de Auratán</p>
+      </a>
+    </td>
+  </tr>
 </table>
+
 
   <!-- ICONOS -->
   
