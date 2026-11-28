@@ -464,8 +464,6 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
   </tr>
 </table>
 
-<br><br>
-
 <!-- SECCION DE CONTACTO -->
 
 <h2 align="center">CONTACTO</h2>
