@@ -80,12 +80,12 @@ Y Mis roles principales donde me gustaria desempeñarme son:
   &nbsp;gracias a mis años estudiante y formación he adquirido experiencia perfeccionando mis habilidades en herramientas digitales, &nbsp;optimizando mi eficiencia laboral.
 Gracias a esto puedo desempeñarme tambien sin problema en cualquier otro rol, por ejemplo ya eh &nbsp;trabajado previamente en:
   
--UX y UI Designer
--Game Designer
--Programmer(C#)
--QA(Quality Assurance
--Animator
--Entre otros,...
+- UX y UI Designer
+- Game Designer
+- Programmer(C#)
+- QA(Quality Assurance
+- Animator
+- Entre otros,...
 
     
 </p>
