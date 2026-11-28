@@ -394,36 +394,34 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 
 <h2 align="center">ENLACE A DRIVE</h2>
 
-<p>Enlaces directos a mi Drive Personal:</p>
+<p align="center">Enlaces Directos a mi Drive Personal</p>
 
 <br>
 
-<table align="center" width="100%" cellpadding="12" cellspacing="0">
+<table width="100%">
   <tr>
     <!-- LINK DE RECURSOS -->
     <td align="center" width="33%">
       <a href="https://drive.google.com/drive/folders/14ZjrWb4VKIurCs9YLhg0tkQVGw5VzJo8?usp=sharing">
         <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoDrivepng.png" width="60">
         <br>
-        <b>Link de todos los Recursos</b>
+        Link de todos los Recursos
       </a>
     </td>
-
     <!-- LINK DEL CV -->
     <td align="center" width="33%">
       <a href="https://drive.google.com/file/d/14il6lrWYbeISzTdOYJD3mM7TyZr6JZrE/view?usp=drive_link">
         <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoCV2.png" width="60">
         <br>
-        <b>Link del CV</b>
+        Link del CV
       </a>
     </td>
-
-    <!-- LINK CARTA DE PRESENTACIÓN -->
+    <!-- LINK DE LA CARTA -->
     <td align="center" width="33%">
       <a href="https://docs.google.com/document/d/1O4M1Npcd7GJYVpxwHsgcLAOy3yvpIheB/edit?usp=drive_link&ouid=100313956477176907688&rtpof=true&sd=true">
         <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoCarta2.png" width="60">
         <br>
-        <b>Link de la Carta de Presentación</b>
+        Link de la Carta de Presentación
       </a>
     </td>
   </tr>
@@ -431,13 +429,13 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 
 <br><br>
 
-<!-- CONTACTO -->
+<!-- SECCION DE CONTACTO -->
 
 <h2 align="center">CONTACTO</h2>
 
-<p>Mis Redes:</p>
+<p align="center">Mis Redes</p>
 
-<table align="center" width="100%" cellpadding="10">
+<table width="100%">
   <!-- TITULOS -->
   <tr>
     <td align="center"><b>Correo</b></td>
@@ -452,13 +450,11 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
         <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoCorreopng.png" width="60">
       </a>
     </td>
-
     <td align="center">
       <a href="https://www.artstation.com/sebashhx_mun99">
         <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoArtStationpng.png" width="60">
       </a>
     </td>
-
     <td align="center">
       <a href="https://sketchfab.com/SebmunozX">
         <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/LogoSketchfab.png" width="60">
@@ -468,14 +464,18 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 
   <!-- TEXTOS -->
   <tr>
-    <td align="center">munozsebastianx@gmail.com</td>
-
     <td align="center">
-      <a href="https://www.artstation.com/sebashhx_mun99">ArtStation</a>
+      munozsebastianx@gmail.com
     </td>
-
     <td align="center">
-      <a href="https://sketchfab.com/SebmunozX">Sketchfab</a>
+      <a href="https://www.artstation.com/sebashhx_mun99">
+        https://www.artstation.com/sebashhx_mun99
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://sketchfab.com/SebmunozX">
+        https://sketchfab.com/SebmunozX
+      </a>
     </td>
   </tr>
 </table>
@@ -488,16 +488,17 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
   <img src="https://raw.githubusercontent.com/sebasmun47/sebasmun47/main/MorganaLogoC.png" width="100">
 </p>
 
+<!-- MENSAJE FINAL -->
+
 <h2 align="center">
-  ¡Gracias por visitar mi portafolio!
+  Gracias por visitar mi portafolio.
   <br>
-  No dudes en contactarme a mi correo ante cualquier duda.
+  ¡No dudes en contactarme a mi correo ante cualquier duda!
 </h2>
 
 <br><br>
 
-<!-- BOTON VOLVER -->
-
+<!-- BOTON VOLVER AL INICIO -->
 <table align="center">
   <tr>
     <td align="center">
@@ -512,11 +513,15 @@ Estuve a cargo del liderazgo del área de diseño, coordinando y supervisando el
 
 <br><br>
 
+<!-- INFORMACION DEL PORTAFOLIO -->
+
 <p align="center">
   Portafolio desarrollado por mí mismo y en constante actualización.
   <br><br>
   Last Edited On: 27/11/2026
 </p>
+
+
 
 
 
